@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1a06a691_720006ff",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-12-08T17:51:04Z",
+      "side": 1,
+      "message": "Merge with https://review.lineageos.org/c/LineageOS/android_packages_apps_Nfc/+/518678",
+      "revId": "21e962554fefc2ec742a238ad7bedf261bf1efec",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
